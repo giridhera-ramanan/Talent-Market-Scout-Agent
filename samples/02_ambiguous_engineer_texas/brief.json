@@ -1,0 +1,317 @@
+{
+  "status": "ok",
+  "role": "Civil Engineer",
+  "location": "Texas",
+  "summary": "The Texas market for civil‑engineering roles is active, with 92 recent postings from 40 distinct employers. Salary is disclosed in nearly half of the ads, with the middle 50% of disclosed pay ranging from $107,400 to $125,000. Key skills include PE, land development, and power generation.",
+  "insights": [
+    {
+      "text": "The demand side shows 92 relevant postings, indicating a healthy market for civil‑engineering roles in Texas.",
+      "confidence": "High",
+      "postings_count": 92,
+      "supporting_count": null,
+      "evidence_key": "demand",
+      "confidence_reason": "92 postings with usable data"
+    },
+    {
+      "text": "Only 44 of 92 postings (48%) disclose pay, which is a moderate disclosure rate.",
+      "confidence": "High",
+      "postings_count": 92,
+      "supporting_count": 44,
+      "evidence_key": "pay_disclosure",
+      "confidence_reason": "92 postings with usable data"
+    },
+    {
+      "text": "The middle 50% of disclosed pay ranges from $107,400 to $125,000, reflecting competitive compensation.",
+      "confidence": "High",
+      "postings_count": 44,
+      "supporting_count": null,
+      "evidence_key": "salary",
+      "confidence_reason": "44 postings with usable data"
+    },
+    {
+      "text": "The most frequently requested skills are PE (15 postings) and land development (12 postings), followed by power generation and structural design (6 each).",
+      "confidence": "Medium",
+      "postings_count": 89,
+      "supporting_count": null,
+      "evidence_key": "skills",
+      "confidence_reason": "89 postings with usable data; skills are read from truncated posting snippets, so shares are underestimates"
+    },
+    {
+      "text": "The top three employers (Gpac, Jobot, and Liberty Personnel Services, Inc) account for 34.8% of postings, showing concentrated demand.",
+      "confidence": "High",
+      "postings_count": 92,
+      "supporting_count": null,
+      "evidence_key": "employers",
+      "confidence_reason": "92 postings with usable data"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Structural Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "period": "annual",
+      "low": 107400.0,
+      "high": 125000.0,
+      "basis_postings": 44,
+      "note": "Middle 50% of disclosed pay (25th-75th percentile)."
+    },
+    "salary_note": null,
+    "lead_skills": [
+      "PE",
+      "Land Development",
+      "Power Generation",
+      "Structural Design",
+      "Project Management",
+      "Structural Engineer"
+    ]
+  },
+  "hiring_outlook": "Favourable",
+  "hiring_outlook_reason": "Signals: 40 distinct employers competing (demand-side proxy; no candidate-supply data).",
+  "stats": {
+    "demand": {
+      "n_fetched_raw": 100,
+      "n_duplicates_removed": 7,
+      "n_after_dedupe": 93,
+      "n_over_cap_dropped": 0,
+      "n_relevant": 92,
+      "api_total_available": 195,
+      "top_titles": [
+        {
+          "name": "Structural Engineer",
+          "count": 22
+        },
+        {
+          "name": "Civil Engineer",
+          "count": 11
+        },
+        {
+          "name": "Civil Engineer - Transportation",
+          "count": 4
+        },
+        {
+          "name": "Civil Engineer (Professional Engineer)",
+          "count": 4
+        },
+        {
+          "name": "Sr. Civil Engineer",
+          "count": 3
+        }
+      ]
+    },
+    "recency": {
+      "window_days": 30,
+      "n_dated": 92,
+      "median_age_days": 11.9,
+      "share_within_7d": 0.38,
+      "share_within_14d": 0.543
+    },
+    "employers": {
+      "n_with_employer": 92,
+      "n_distinct": 40,
+      "top": [
+        {
+          "name": "Gpac",
+          "count": 18
+        },
+        {
+          "name": "Jobot",
+          "count": 10
+        },
+        {
+          "name": "Liberty Personnel Services, Inc",
+          "count": 4
+        },
+        {
+          "name": "LVI Associates",
+          "count": 4
+        },
+        {
+          "name": "Kimley-Horn",
+          "count": 4
+        },
+        {
+          "name": "Quanta Services",
+          "count": 3
+        },
+        {
+          "name": "Raytheon",
+          "count": 3
+        },
+        {
+          "name": "Actalent",
+          "count": 3
+        },
+        {
+          "name": "Baird, Hampton & Brown",
+          "count": 3
+        },
+        {
+          "name": "SFE",
+          "count": 3
+        }
+      ],
+      "top3_share": 0.348
+    },
+    "salary": {
+      "currency": "USD",
+      "period": "annual",
+      "n_relevant": 92,
+      "n_disclosed": 44,
+      "n_predicted_excluded": 48,
+      "n_usable": 44,
+      "n_outliers_dropped": 0,
+      "n_hourly_converted": 0,
+      "n_monthly_converted": 0,
+      "disclosure_rate": 0.478,
+      "median": 115000.0,
+      "p25": 107375.0,
+      "p75": 125000.0,
+      "display": {
+        "median": "$115,000",
+        "p25": "$107,400",
+        "p75": "$125,000"
+      },
+      "fx": null
+    },
+    "skills": {
+      "n_with_skills": 89,
+      "avg_skills_per_posting": 3.0,
+      "top": [
+        {
+          "skill": "PE",
+          "count": 15,
+          "share": 0.169
+        },
+        {
+          "skill": "Land Development",
+          "count": 12,
+          "share": 0.135
+        },
+        {
+          "skill": "Power Generation",
+          "count": 6,
+          "share": 0.067
+        },
+        {
+          "skill": "Structural Design",
+          "count": 6,
+          "share": 0.067
+        },
+        {
+          "skill": "Project Management",
+          "count": 5,
+          "share": 0.056
+        },
+        {
+          "skill": "Structural Engineer",
+          "count": 5,
+          "share": 0.056
+        },
+        {
+          "skill": "Professional Engineer",
+          "count": 4,
+          "share": 0.045
+        },
+        {
+          "skill": "Senior Civil Engineer",
+          "count": 4,
+          "share": 0.045
+        },
+        {
+          "skill": "Permitting",
+          "count": 3,
+          "share": 0.034
+        },
+        {
+          "skill": "AI software",
+          "count": 3,
+          "share": 0.034
+        },
+        {
+          "skill": "Planning",
+          "count": 3,
+          "share": 0.034
+        },
+        {
+          "skill": "EPC",
+          "count": 3,
+          "share": 0.034
+        },
+        {
+          "skill": "Battery Energy Storage",
+          "count": 3,
+          "share": 0.034
+        },
+        {
+          "skill": "Renewables",
+          "count": 3,
+          "share": 0.034
+        },
+        {
+          "skill": "Transmission",
+          "count": 3,
+          "share": 0.034
+        }
+      ],
+      "batches_failed": 0
+    },
+    "work_mode": {
+      "n_analysed": 89,
+      "counts": {
+        "onsite": 13,
+        "hybrid": 13,
+        "unknown": 61,
+        "remote": 2
+      }
+    }
+  },
+  "run_notes": {
+    "model": "groq:openai/gpt-oss-120b",
+    "questions_asked": [
+      {
+        "question": "Which engineering discipline are you looking for? (e.g., software, civil, mechanical, electrical, chemical)",
+        "answer": "civil"
+      },
+      {
+        "question": "Which city or metro area in Texas? (e.g., Austin, Dallas, Houston, San Antonio, or any city)",
+        "answer": "all of texas"
+      }
+    ],
+    "clarification_rounds": 1,
+    "assumptions": [
+      "Interpret \"all of texas\" as the entire state of Texas, United States",
+      "Use \"civil\" to specify the engineering discipline, resulting in the role \"Civil Engineer\""
+    ],
+    "search_rounds": 1,
+    "broadening": [],
+    "plan_edited_by_user": false,
+    "final_search_plan": {
+      "title_variants": [
+        "Civil Engineer",
+        "Structural Engineer",
+        "Construction Engineer",
+        "Project Engineer"
+      ],
+      "location": "Texas",
+      "country_code": "us",
+      "max_days_old": 30,
+      "target_postings": 100,
+      "title_only": true,
+      "seniority": null,
+      "work_mode": null,
+      "rationale": "Broad Texas search for civil‑engineering titles captures the full state‑wide talent pool while keeping focus on relevant job titles."
+    },
+    "postings_fetched_raw": 100,
+    "postings_after_dedupe": 93,
+    "postings_relevant": 92,
+    "postings_analysed_by_llm": 90,
+    "batches_total": 10,
+    "batches_failed": 0,
+    "api_errors": [],
+    "warnings": [
+      "1 sentence(s) in the model's brief had numbers that are not in the statistics or made unsupported claims (candidate supply, benchmarks); they were replaced with statistics-based wording.",
+      "48 postings carried API-predicted pay; these were NOT counted as disclosed and are excluded from pay figures."
+    ]
+  },
+  "generated_at": "2026-12-13T18:05:50+00:00"
+}

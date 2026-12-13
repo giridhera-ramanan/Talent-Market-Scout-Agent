@@ -1,0 +1,293 @@
+{
+  "status": "ok",
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "In Bangalore, the data analyst market shows steady recent activity with 43 postings from a wide range of employers. Salary transparency is limited, with only 11.6% of postings disclosing pay, and the most requested skills are SQL and Analytics.",
+  "insights": [
+    {
+      "text": "43 postings were identified as relevant out of 95 after deduplication.",
+      "confidence": "High",
+      "postings_count": 43,
+      "supporting_count": null,
+      "evidence_key": "demand",
+      "confidence_reason": "43 postings with usable data"
+    },
+    {
+      "text": "34.9% of postings are within the last 7 days and 72.1% within the last 14 days, showing recent demand.",
+      "confidence": "High",
+      "postings_count": 43,
+      "supporting_count": null,
+      "evidence_key": "recency",
+      "confidence_reason": "43 postings with usable data"
+    },
+    {
+      "text": "39 distinct employers posted 43 jobs, with the top three employers accounting for 14% of postings.",
+      "confidence": "High",
+      "postings_count": 43,
+      "supporting_count": null,
+      "evidence_key": "employers",
+      "confidence_reason": "43 postings with usable data"
+    },
+    {
+      "text": "Only 5 of 43 postings (11.6%) disclosed salary; disclosed median is ₹1,450,000, with the middle 50% ranging from ₹1,100,000 to ₹1,600,000.",
+      "confidence": "Low",
+      "postings_count": 5,
+      "supporting_count": null,
+      "evidence_key": "salary",
+      "confidence_reason": "5 postings with usable data"
+    },
+    {
+      "text": "SQL and Analytics each appear in 5 postings (11.6% share), the most common skills.",
+      "confidence": "Medium",
+      "postings_count": 43,
+      "supporting_count": null,
+      "evidence_key": "skills",
+      "confidence_reason": "43 postings with usable data; skills are read from truncated posting snippets, so shares are underestimates"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": null,
+    "salary_note": "Only 5 postings disclose usable pay (need at least 10); no reliable band can be given.",
+    "lead_skills": [
+      "SQL",
+      "Analytics",
+      "Data Quality",
+      "Python",
+      "Data Science"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "43 postings from 39 distinct employers and a modest pay disclosure rate of 11.6% indicate many firms are chasing similar profiles, so strong pay and ad quality will matter.",
+  "stats": {
+    "demand": {
+      "n_fetched_raw": 100,
+      "n_duplicates_removed": 5,
+      "n_after_dedupe": 95,
+      "n_over_cap_dropped": 0,
+      "n_relevant": 43,
+      "api_total_available": 131,
+      "top_titles": [
+        {
+          "name": "Data Analyst",
+          "count": 9
+        },
+        {
+          "name": "Senior Data Analyst",
+          "count": 8
+        },
+        {
+          "name": "Data Management Analyst",
+          "count": 2
+        },
+        {
+          "name": "Sr. Data Analyst",
+          "count": 1
+        },
+        {
+          "name": "BI/Data Analyst - Power Platform",
+          "count": 1
+        }
+      ]
+    },
+    "recency": {
+      "window_days": 30,
+      "n_dated": 43,
+      "median_age_days": 9.8,
+      "share_within_7d": 0.349,
+      "share_within_14d": 0.721
+    },
+    "employers": {
+      "n_with_employer": 43,
+      "n_distinct": 39,
+      "top": [
+        {
+          "name": "Smiths Detection",
+          "count": 2
+        },
+        {
+          "name": "Eurofins GSC IT DC",
+          "count": 2
+        },
+        {
+          "name": "Target",
+          "count": 2
+        },
+        {
+          "name": "Euromonitor",
+          "count": 2
+        },
+        {
+          "name": "Time Hack Consulting",
+          "count": 1
+        },
+        {
+          "name": "Aditi Tech Consulting Private Limited",
+          "count": 1
+        },
+        {
+          "name": "Gururo",
+          "count": 1
+        },
+        {
+          "name": "India’s first online school",
+          "count": 1
+        },
+        {
+          "name": "IBM",
+          "count": 1
+        },
+        {
+          "name": "Danaher Corporation",
+          "count": 1
+        }
+      ],
+      "top3_share": 0.14
+    },
+    "salary": {
+      "currency": "INR",
+      "period": "annual",
+      "n_relevant": 43,
+      "n_disclosed": 5,
+      "n_predicted_excluded": 0,
+      "n_usable": 5,
+      "n_outliers_dropped": 0,
+      "n_hourly_converted": 0,
+      "n_monthly_converted": 0,
+      "disclosure_rate": 0.116,
+      "median": 1450000.0,
+      "p25": 1100000.0,
+      "p75": 1600000.0,
+      "display": {
+        "median": "₹1,450,000",
+        "p25": "₹1,100,000",
+        "p75": "₹1,600,000"
+      },
+      "fx": null
+    },
+    "skills": {
+      "n_with_skills": 43,
+      "avg_skills_per_posting": 2.7,
+      "top": [
+        {
+          "skill": "SQL",
+          "count": 5,
+          "share": 0.116
+        },
+        {
+          "skill": "Analytics",
+          "count": 5,
+          "share": 0.116
+        },
+        {
+          "skill": "Data Quality",
+          "count": 3,
+          "share": 0.07
+        },
+        {
+          "skill": "Python",
+          "count": 3,
+          "share": 0.07
+        },
+        {
+          "skill": "Data Science",
+          "count": 3,
+          "share": 0.07
+        },
+        {
+          "skill": "Reporting",
+          "count": 3,
+          "share": 0.07
+        },
+        {
+          "skill": "Power BI",
+          "count": 2,
+          "share": 0.047
+        },
+        {
+          "skill": "Data Analytics",
+          "count": 2,
+          "share": 0.047
+        },
+        {
+          "skill": "AI",
+          "count": 2,
+          "share": 0.047
+        },
+        {
+          "skill": "Data Modeling",
+          "count": 2,
+          "share": 0.047
+        },
+        {
+          "skill": "Data Cleaning",
+          "count": 2,
+          "share": 0.047
+        },
+        {
+          "skill": "Data Analysis",
+          "count": 2,
+          "share": 0.047
+        },
+        {
+          "skill": "Enterprise Data Governance",
+          "count": 2,
+          "share": 0.047
+        },
+        {
+          "skill": "Data Architecture",
+          "count": 2,
+          "share": 0.047
+        },
+        {
+          "skill": "DAX",
+          "count": 1,
+          "share": 0.023
+        }
+      ],
+      "batches_failed": 0
+    },
+    "work_mode": {
+      "n_analysed": 43,
+      "counts": {
+        "unknown": 40,
+        "onsite": 3
+      }
+    }
+  },
+  "run_notes": {
+    "model": "groq:openai/gpt-oss-120b",
+    "questions_asked": [],
+    "clarification_rounds": 0,
+    "assumptions": [],
+    "search_rounds": 1,
+    "broadening": [],
+    "plan_edited_by_user": false,
+    "final_search_plan": {
+      "title_variants": [
+        "Data Analyst",
+        "Business Analyst",
+        "Data Insights Analyst",
+        "Data Reporting Analyst",
+        "Data Specialist"
+      ],
+      "location": "Bangalore",
+      "country_code": "in",
+      "max_days_old": 30,
+      "target_postings": 100,
+      "title_only": true,
+      "seniority": null,
+      "work_mode": null,
+      "rationale": "These variants capture the common titles employers use for data analysis roles in Bangalore, ensuring a focused and relevant search."
+    },
+    "postings_fetched_raw": 100,
+    "postings_after_dedupe": 95,
+    "postings_relevant": 43,
+    "postings_analysed_by_llm": 95,
+    "batches_total": 10,
+    "batches_failed": 0,
+    "api_errors": [],
+    "warnings": []
+  },
+  "generated_at": "2026-12-13T17:56:57+00:00"
+}

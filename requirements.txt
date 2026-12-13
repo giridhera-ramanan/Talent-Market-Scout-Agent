@@ -1,0 +1,15 @@
+langgraph>=1.0
+langchain>=1.0
+langchain-core>=1.0
+langchain-anthropic>=1.0
+langchain-groq>=1.0
+requests>=2.31
+python-dotenv>=1.0
+pydantic>=2.6
+streamlit>=1.40
+pytest>=8.0
+
+# Optional: use another LLM provider by installing its package and setting
+# SCOUT_MODEL, e.g. SCOUT_MODEL=openai:gpt-4.1  or  google_genai:gemini-2.5-pro
+# langchain-openai
+# langchain-google-genai

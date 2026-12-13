@@ -1,0 +1,20 @@
+{
+  "request": {
+    "role": "Engineer",
+    "location": "Texas"
+  },
+  "pauses": [
+    {
+      "type": "clarify",
+      "questions": [
+        "Which engineering discipline are you looking for? (e.g., software, civil, mechanical, electrical, chemical)",
+        "Which city or metro area in Texas? (e.g., Austin, Dallas, Houston, San Antonio, or any city)"
+      ],
+      "answers": [
+        "civil",
+        "all of texas"
+      ]
+    }
+  ],
+  "note": ""
+}
