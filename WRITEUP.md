@@ -17,7 +17,7 @@ Two pauses, both `interrupt()` inside a small node, with a `MemorySaver` and a `
 - **The hiring outlook is a demand-side proxy.** We see postings, not candidate supply or time-to-hire, so "Hard to fill" is an inference.
 - **Relevance has two stages.** The "enough postings?" decision uses a title-token heuristic that can miss synonyms (triggering needless broadening) while the final relevance comes from the LLM per posting.
 - **Location matching is delegated to Adzuna's `where` search**, so unusual spellings or very small places may return nothing or a wider area; the API's "total matching listings" is keyword-based and loose.
-- **The number audit is regex-based**: it can reject valid prose (and misses number words like "a third"). It fails safe: after retries a template brief built from the stats is used.
+- **The number audit is regex-based**: it can reject valid prose (and misses number words like "a third"). It fails safe: after retries, offending sentences are replaced with wording built from the stats, or a template brief is used if there is no usable draft.
 - **Free-tier quota.** In one Engineer, Texas run Groq's limit was reached and all 5 analysis batches failed. The run still finished with a brief built from the statistics, with warnings, but it had no skills.
 - Checkpointer and store are in-memory: a restart loses paused runs and remembered preferences.
 
